@@ -69,4 +69,4 @@ strip = true
 [patch.crates-io]
 # rustyfiles' fork of GPUI's Windows layer (window material, renderer); same rev as rustyfiles so HyperTask looks and
 # behaves like it.
-gpui-pre-windows = { git = "https://github.com/gelenmedya/gpui-pre-windows", rev = "1f11b7abb83158a67cc9b9a99053fd8896c979ea" }
+gpui-pre-windows = { git = "https://github.com/Vatthanachai/gpui-pre-windows", rev = "1f11b7abb83158a67cc9b9a99053fd8896c979ea" }
